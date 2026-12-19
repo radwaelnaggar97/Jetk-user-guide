@@ -132,3 +132,6 @@ li.sub a[aria-current]{color:var(--link);font-weight:700}
 .flow .fb .pl{background:var(--accent,#0aa2d8);color:#fff;border-color:transparent}
 .flow .fd{display:flex;gap:5px}.flow .fd i{width:8px;height:8px;border-radius:50%;background:var(--line)}.flow .fd i.on{background:var(--accent,#0aa2d8)}
 @media print{.flow{max-width:none}.flow .fr{display:inline-block!important;vertical-align:top;width:31%;margin:0 1% 10px}.flow .fb{display:none}}
+
+/* Long setting keys wrap on phones */
+@media(max-width:700px){a.sk,a.sk code,.sp,main code{white-space:normal;overflow-wrap:anywhere;word-break:break-word;max-width:100%}}
