@@ -70,7 +70,7 @@ figcaption{font-size:13px;color:var(--muted);padding:6px 4px 0}
 .set .sh b{font-size:16px}
 .set code{font-size:12.5px;background:var(--chip);border-radius:6px;padding:2px 7px;direction:ltr;unicode-bidi:isolate;color:var(--chipink)}
 .set .tg{font-size:12px;border-radius:999px;padding:2px 9px;background:var(--chip);color:var(--chipink)}
-.set .tg.req{background:light-dark(#fdecec,#4a1d1d);color:light-dark(#a12626,#ffb4b4)}.set .tg.appr{background:light-dark(#fff4e0,#3a2a10);color:light-dark(#8a5a00,#ffd27a)}.set .tg.app{background:light-dark(#e6f6ee,#123526);color:light-dark(#17663f,#8fe0b5)}
+.set .tg.idle{background:light-dark(#eceff3,#2b3038);color:var(--muted)}.set .tg.req{background:light-dark(#fdecec,#4a1d1d);color:light-dark(#a12626,#ffb4b4)}.set .tg.appr{background:light-dark(#fff4e0,#3a2a10);color:light-dark(#8a5a00,#ffd27a)}.set .tg.app{background:light-dark(#e6f6ee,#123526);color:light-dark(#17663f,#8fe0b5)}
 .set p{margin:8px 0 4px}.set .ef{color:var(--muted)}
 .set dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:8px 0 0;font-size:14px}
 .set dt{color:var(--muted)}.set dd{margin:0}
