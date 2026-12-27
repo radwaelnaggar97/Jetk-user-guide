@@ -592,5 +592,9 @@ window.IMGMAP = {
  "en/wl_app_kp1": "img/en/wl_app_kp1.jpg",
  "en/wl_app_kp2": "img/en/wl_app_kp2.jpg",
  "en/wl_app_tax": "img/en/wl_app_tax.jpg",
- "en/wl_app_topup": "img/en/wl_app_topup.jpg"
+ "en/wl_app_topup": "img/en/wl_app_topup.jpg",
+ "ar/pr_dynamic": "img/ar/pr_dynamic.jpg",
+ "ar/dyn_band": "img/ar/dyn_band.jpg",
+ "en/pr_dynamic": "img/en/pr_dynamic.jpg",
+ "en/dyn_band": "img/en/dyn_band.jpg"
 };
