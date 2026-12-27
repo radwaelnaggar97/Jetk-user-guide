@@ -600,5 +600,13 @@ window.IMGMAP = {
 "ar/bk_service_level": "img/ar/bk_service_level.jpg",
 "en/bk_service_level": "img/en/bk_service_level.jpg",
 "ar/ct_service_page": "img/ar/ct_service_page.jpg",
-"en/ct_service_page": "img/en/ct_service_page.jpg"
+"en/ct_service_page": "img/en/ct_service_page.jpg",
+"ar/ct_rule_tag": "img/ar/ct_rule_tag.jpg",
+"ar/ct_block_new": "img/ar/ct_block_new.jpg",
+"ar/ct_pkg_end": "img/ar/ct_pkg_end.jpg",
+"ar/ct_pkg_addons": "img/ar/ct_pkg_addons.jpg",
+"en/ct_rule_tag": "img/en/ct_rule_tag.jpg",
+"en/ct_block_new": "img/en/ct_block_new.jpg",
+"en/ct_pkg_end": "img/en/ct_pkg_end.jpg",
+"en/ct_pkg_addons": "img/en/ct_pkg_addons.jpg"
 };
